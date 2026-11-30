@@ -8,9 +8,8 @@ description: 'HW9: Peer Review'
 
 ## Peer Reviews
 
-* Check your paper assignments below.
-* Complete reviews for the two assigned papers using [this form](https://forms.office.com/r/CH8AQmD45F).
-* Make sure to fill out the form twice, one for each paper.
+* Check your paper assignment below.
+* Complete the review for your assigned paper using [this form](https://forms.office.com/r/CH8AQmD45F).
 
 ## AI Usage
 

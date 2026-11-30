@@ -125,6 +125,13 @@ const sidebars = {
       ],
     },
     {
+      type: 'category',
+      label: 'Research Paper',
+      items: [
+        'chapters/research_paper/homework',
+      ],
+    },
+    {
       type: 'html',
       value: '<hr class="sidebar-sep" />',
       defaultStyle: true,

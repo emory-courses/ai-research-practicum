@@ -37,8 +37,8 @@ description: 'Fall 2026'
 | 11/30 | [Poster Preparation](/chapters/presentations/poster_presentation) |  |
 | 12/02 | [Peer Review](/chapters/peer_review) | [HW8: Conclusion & Abstract](/chapters/conclusion_and_abstract/homework) (W) |
 | 12/07 | Poster Presentations 1 | |
-| 12/09 | Poster Presentations 2 | HW9: Peer Review |
-| 12/16 | Research Paper Due (no class) | |
+| 12/09 | Poster Presentations 2 | [HW9: Peer Review](/chapters/peer_review/homework) |
+| 12/16 | Research Paper Due (no class) | [Research Paper](/chapters/research_paper/homework) |
 
 **(W)**: Writing assignments
 
