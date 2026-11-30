@@ -34,7 +34,7 @@ description: 'Fall 2026'
 | 11/18 | PT4-2: Experiments & Analysis | [HW7: Analysis](/chapters/analysis/homework) (W) |
 | 11/23 | [Conclusion & Abstract](/chapters/conclusion_and_abstract/conclusion) | |
 | 11/25 | **Thanksgiving Recess** | |
-| 11/30 | Poster Preparation |  |
+| 11/30 | [Poster Preparation](/chapters/presentations/poster_presentation) |  |
 | 12/02 | Peer Review | [HW8: Conclusion & Abstract](/chapters/conclusion_and_abstract/homework) (W) |
 | 12/07 | Poster Presentations 1 | |
 | 12/09 | Poster Presentations 2 | HW9: Peer Review |
