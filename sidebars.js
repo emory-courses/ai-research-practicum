@@ -118,9 +118,10 @@ const sidebars = {
     },
     {
       type: 'category',
-      label: 'Presentations',
+      label: 'Poster Presentation',
       items: [
-        'chapters/presentations/overview',
+        'chapters/presentations/poster_presentation',
+        'chapters/presentations/homework',
       ],
     },
     {
