@@ -112,7 +112,7 @@ const sidebars = {
       type: 'category',
       label: 'Peer Review',
       items: [
-        'chapters/peer_review/overview',
+        'chapters/peer_review/peer_review',
         'chapters/peer_review/homework',
       ],
     },

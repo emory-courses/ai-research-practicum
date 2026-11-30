@@ -14,15 +14,9 @@ description: Poster Presentation
 
 ## Rubric
 
-* **Content** (1 point)
-  * Are the input and output of the task clearly described with real examples?
-  * Is it clear how the input is used by the approach to generate the output?
-  * Are the key results and takeaway easy to find, and do they follow the storyline of the paper?
-* **Design** (1 point)
-  * Is the poster visually organized, with a clear focal figure and a header containing all required information?
-  * Are the figures high-resolution or vectorized, the tables created natively, and the fonts readable from a distance?
-  * Is the amount of text kept low, so the poster is not a copy of the paper?
-* **Presentation** (1 point)
-  * Can the team explain the work concisely in reasonable time?
-  * Do all team members participate and answer questions accurately?
-  * Does the team engage visitors and respond well to feedback?
+* **Task & Examples**: Are the input and output clearly described with real examples (1 point)?
+* **Approach**: Is it clear how the input is used by the method to generate the output (1 point)?
+* **Results & Takeaway**: Are the key results and the main takeaway easy to find, following the storyline of the paper (1 point)?
+* **Layout**: Is the poster well organized, with a clear focal figure, a complete header, and little text (1 point)?
+* **Visual Quality**: Are the figures high-resolution or vectorized, the tables created natively, and the fonts readable from a distance (1 point)?
+* **Delivery**: Can the team explain the work concisely and answer questions accurately, with all members participating (1 point)?

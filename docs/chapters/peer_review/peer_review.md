@@ -19,7 +19,7 @@ title: Peer Review
    * Discuss disagreements
    * Update reviews if needed
    * Identify questions for authors
-4. **Author Response** (Week 6)
+4. **Author Response**
    * Authors see all reviews
    * Write response addressing key concerns
    * Provide additional results and/or clarification
@@ -41,7 +41,7 @@ title: Peer Review
      * Response to author clarifications
      * Broader impact and novelty
      * Reviewer expertise and confidence
-7. **Senior Area Chair Review** (Week 9)
+7. **Senior Area Chair Review**
    * SACs review all recommendations in their area
    * Ensure consistent standards across ACs
    * Flag papers for Program Chairs (PCs)' attention
