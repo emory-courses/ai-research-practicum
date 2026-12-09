@@ -10,6 +10,7 @@ description: Research Paper
 
 * Submit the PDF version of your final research paper in your team overleaf project by 12/16.
 * The paper must include all sections written throughout the semester, revised based on the feedback you received from the instructor and the peer reviews.
+* The paper must be at least 8 pages and at most 10 pages, excluding references and the appendix.
 
 ## Rubric
 
